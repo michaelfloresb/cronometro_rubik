@@ -1,0 +1,31 @@
+@import url(../src/css/colores.css);
+
+:root {
+  width: 100%;
+  height: 100vh;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  background-color: var(--Background);
+}
+
+html {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+
+}
+
+#root {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}

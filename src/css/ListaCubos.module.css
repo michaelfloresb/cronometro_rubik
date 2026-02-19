@@ -1,0 +1,46 @@
+@import url(colores.css);
+
+.contenedor {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-direction: row;
+}
+
+.contenedorCubos {
+    background-color: var(--Background-2);
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: solid 1px var(--Texto-3);
+}
+
+.activado,
+.desactivado {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.desactivado {
+    color: var(--Texto-3);
+}
+
+.desactivado:hover {
+    color: dodgerblue;
+    cursor: pointer;
+}
+
+.activado {
+    color: var(--Texto);
+    background-color: dodgerblue;
+    cursor: pointer;
+}
