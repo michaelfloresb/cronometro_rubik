@@ -6,7 +6,7 @@
 
 ## 📸 Vista de la Aplicación
 
-![SolvTime Dashboard](URL_DE_TU_IMAGEN_AQUI)
+![SolvTime Dashboard](./public/img/home.png)
 
 ---
 
